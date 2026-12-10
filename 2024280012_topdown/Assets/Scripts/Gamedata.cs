@@ -13,5 +13,9 @@ public static class GameData
         hp = 10;
         attack = 2;
         potions = 0;
+        keys = 0;   // Reset 안, potions = 0; 아래에 추가
+
+
     }
+     public static int keys = 0;   // potions 줄 아래에 추가
 }
