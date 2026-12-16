@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 54ff95c7a08dbdd4e81fdac3c1111b53
+guid: e7c04b1b0e1a6604fb687912c3435fd7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8272652831924498263
-    second: till+_0
+      213: -2632398620520852247
+    second: battle_shadow_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: till+_0
+      name: battle_shadow_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 16
-        height: 16
+        x: 3
+        y: 2
+        width: 20
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9a0d20b6412a13d80800000000000000
-      internalID: -8272652831924498263
+      spriteID: 9e450a4d667d77bd0800000000000000
+      internalID: -2632398620520852247
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      till+_0: -8272652831924498263
+      battle_shadow_0: -2632398620520852247
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

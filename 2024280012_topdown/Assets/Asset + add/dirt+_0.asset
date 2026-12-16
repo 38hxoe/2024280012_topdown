@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: bench_0
+  m_Name: dirt+_0
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: -5393949342150720945, guid: 70c61852ede9c7847b4a09845dde8bb6, type: 3}
+  m_Sprite: {fileID: -4485555033576377329, guid: cacd4f3093efd5440b6105399b14d812, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
