@@ -31,6 +31,21 @@ public class Talk : MonoBehaviour
         dialogueBox.Open(this);
     }
 
+    // 선택지 직후 창이 닫히는 타이밍을 피해 다음 대사를 바로 띄우는 함수
+    public void SayNext(Talk nextTalk)
+    {
+        StartCoroutine(SayNextRoutine(nextTalk));
+    }
+
+    IEnumerator SayNextRoutine(Talk nextTalk)
+    {
+        yield return null; // 이전 선택지 창이 닫히는 프레임까지 대기
+        if (nextTalk != null)
+        {
+            nextTalk.Say();
+        }
+    }
+
     void Update()
     {
         if (dialogueBox == null) return;

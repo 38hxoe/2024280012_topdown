@@ -36,12 +36,14 @@ public class BattleScreen : MonoBehaviour
     private int cursor = 0, startFrame = 0;
     private bool isEnding = false;
     private Vector2 originalImagePos;
+    private Vector3 originalImageScale; // ★ 추가: 기본 이미지 크기 기억
 
     void Awake()
     {
         if (enemyImage != null)
         {
             originalImagePos = enemyImage.rectTransform.anchoredPosition;
+            originalImageScale = enemyImage.rectTransform.localScale; // ★ 추가
         }
     }
 
@@ -53,6 +55,7 @@ public class BattleScreen : MonoBehaviour
         enemyImage.sprite = enemy.picture;
         enemyImage.color = Color.white;
         enemyImage.rectTransform.anchoredPosition = originalImagePos;
+        enemyImage.rectTransform.localScale = originalImageScale * enemy.imageScale; // ★ 추가: 몬스터별 배율 적용
         enemyImage.gameObject.SetActive(true);
 
         if (battleMessagePanel != null) battleMessagePanel.SetActive(true);

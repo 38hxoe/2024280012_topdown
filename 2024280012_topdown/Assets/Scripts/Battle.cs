@@ -26,6 +26,7 @@ public class Battle : MonoBehaviour
     public Sprite picture;
     public Sprite[] hurtPictures;
     public Sprite deadPicture;
+    public float imageScale = 1f;         // ★ 추가: 기본 1배 (대장/보스만 1.5나 2 등으로 변경)
 
     public int hp = 5;
     public int attack = 2;

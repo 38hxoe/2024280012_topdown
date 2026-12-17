@@ -14,7 +14,7 @@ PlayerSettings:
   accelerometerFrequency: 60
   companyName: DefaultCompany
   productName: 2024280012_topdown
-  defaultCursor: {fileID: 2800000, guid: 70c61852ede9c7847b4a09845dde8bb6, type: 3}
+  defaultCursor: {fileID: 2800000, guid: c4458a671f265514187c8e094e993857, type: 3}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
   m_ShowUnitySplashScreen: 1
@@ -303,7 +303,7 @@ PlayerSettings:
   - m_BuildTarget: 
     m_Icons:
     - serializedVersion: 2
-      m_Icon: {fileID: 2800000, guid: a3db7de9f6da26549a3272889f7adcdb, type: 3}
+      m_Icon: {fileID: 2800000, guid: 76f761aaf12bc09438790269cc7428e9, type: 3}
       m_Width: 128
       m_Height: 128
       m_Kind: 0
