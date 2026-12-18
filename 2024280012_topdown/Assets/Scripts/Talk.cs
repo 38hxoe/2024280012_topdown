@@ -11,13 +11,16 @@ public class Talk : MonoBehaviour
     public string choice2;
     public UnityEvent onChoice1;
     public UnityEvent onChoice2;
-    public UnityEvent onEnd; // 대화가 모두 끝났을 때 실행되는 이벤트
+    public UnityEvent onEnd;
+
+    [Header("자동 대화 설정 (항아리·함정 등)")]
+    public bool autoTalk = false;
 
     [Header("특정 대사 시 캐릭터 이동 연출")]
-    public Transform moveTarget;                   // 움직일 대상 (player 드래그)
-    public string moveTriggerText = "!!!!";        // 이 글자가 대사에 나올 때 이동
-    public Vector2 moveOffset = new Vector2(1f, 0f); // 이동할 거리 (오른쪽으로 1칸)
-    public float moveDuration = 0.25f;             // 이동하는 데 걸리는 시간(초)
+    public Transform moveTarget;
+    public string moveTriggerText = "!!!!";
+    public Vector2 moveOffset = new Vector2(1f, 0f);
+    public float moveDuration = 0.25f;
 
     public GameObject prompt;
     public DialogueBox dialogueBox;
@@ -31,33 +34,21 @@ public class Talk : MonoBehaviour
         dialogueBox.Open(this);
     }
 
-    // 선택지 직후 창이 닫히는 타이밍을 피해 다음 대사를 바로 띄우는 함수
-    public void SayNext(Talk nextTalk)
+    public void GivePotion(int amount)
     {
-        StartCoroutine(SayNextRoutine(nextTalk));
-    }
-
-    IEnumerator SayNextRoutine(Talk nextTalk)
-    {
-        yield return null; // 이전 선택지 창이 닫히는 프레임까지 대기
-        if (nextTalk != null)
-        {
-            nextTalk.Say();
-        }
+        GameData.potions += amount;
     }
 
     void Update()
     {
         if (dialogueBox == null) return;
 
-        // 1. 대화가 막 시작되었는지 감지
         if (!wasTalking && dialogueBox.isOpen && dialogueBox.nearTalk == this)
         {
             wasTalking = true;
             hasMoved = false;
         }
 
-        // 2. 대화가 진행 중일 때 "!!!!" 대사가 뜨면 캐릭터 한 걸음 이동
         if (wasTalking && dialogueBox.isOpen)
         {
             if (!hasMoved && moveTarget != null && !string.IsNullOrEmpty(moveTriggerText))
@@ -69,7 +60,6 @@ public class Talk : MonoBehaviour
                 }
             }
         }
-        // 3. 대화가 완전히 닫혔을 때 종료 이벤트 실행
         else if (wasTalking && !dialogueBox.isOpen)
         {
             wasTalking = false;
@@ -78,7 +68,6 @@ public class Talk : MonoBehaviour
         }
     }
 
-    // TMP_Text와 일반 UI Text 둘 다 검사
     bool CheckDialogueContains(string keyword)
     {
         TMP_Text[] tmpTexts = dialogueBox.GetComponentsInChildren<TMP_Text>(true);
@@ -96,7 +85,6 @@ public class Talk : MonoBehaviour
         return false;
     }
 
-    // Time.timeScale = 0(대화 일시정지) 상태에서도 부드럽게 이동
     IEnumerator StepForward()
     {
         Vector3 startPos = moveTarget.position;
@@ -117,8 +105,17 @@ public class Talk : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            prompt.SetActive(true);
             dialogueBox.nearTalk = this;
+
+            if (autoTalk)
+            {
+                if (prompt != null) prompt.SetActive(false);
+                Say();
+            }
+            else
+            {
+                if (prompt != null) prompt.SetActive(true);
+            }
         }
     }
 
@@ -126,7 +123,7 @@ public class Talk : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            prompt.SetActive(false);
+            if (prompt != null) prompt.SetActive(false);
             if (!wasTalking)
             {
                 dialogueBox.nearTalk = null;

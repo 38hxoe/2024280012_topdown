@@ -18842,7 +18842,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 1, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 364133394}
@@ -18896,7 +18896,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 9e64db04bf77eee43aa6c74d553e6792, type: 3}
+  m_Sprite: {fileID: -4912519327620469546, guid: a1cbf32954508af4a99dc44589ad0ea6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -19544,7 +19544,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -6040285252927258353, guid: 05eded0fa4da4bc4caf590b193dd8ad4, type: 3}
+  m_Sprite: {fileID: -5993112012373322873, guid: 5c0aaeeae14be654b8230be6cb2f39dd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -49863,7 +49863,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -6040285252927258353, guid: 05eded0fa4da4bc4caf590b193dd8ad4, type: 3}
+  m_Sprite: {fileID: -5993112012373322873, guid: 5c0aaeeae14be654b8230be6cb2f39dd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -50583,7 +50583,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 9e64db04bf77eee43aa6c74d553e6792, type: 3}
+  m_Sprite: {fileID: -4912519327620469546, guid: a1cbf32954508af4a99dc44589ad0ea6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -50603,7 +50603,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 1, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1309029093}
@@ -51974,7 +51974,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -7390560224966502635, guid: 616f4cc2ed3c7a949a7d90f6a1c8aa17, type: 3}
+  m_Sprite: {fileID: 3154686696890300218, guid: efe7b1f2ab9f50746950cde98abbba3d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -52921,7 +52921,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 9e64db04bf77eee43aa6c74d553e6792, type: 3}
+  m_Sprite: {fileID: -4912519327620469546, guid: a1cbf32954508af4a99dc44589ad0ea6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -52941,7 +52941,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 1, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 732398681}
@@ -111685,6 +111685,8 @@ MonoBehaviour:
   nearTalk: {fileID: 0}
   nearDoor: {fileID: 0}
   portraitImage: {fileID: 2034231223}
+  namePanel: {fileID: 0}
+  noNameY: 0
 --- !u!114 &1888496623
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -125586,7 +125588,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -7390560224966502635, guid: 616f4cc2ed3c7a949a7d90f6a1c8aa17, type: 3}
+  m_Sprite: {fileID: -5993112012373322873, guid: 5c0aaeeae14be654b8230be6cb2f39dd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -126757,7 +126759,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -7635131891296033614, guid: 67889894b82cb2e41a0f8e5649c5b42c, type: 3}
+  m_Sprite: {fileID: -6930905788870033850, guid: 27e80ffd5500c8a46a932d15fc16be62, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

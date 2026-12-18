@@ -81,9 +81,9 @@ public class DialogueBox : MonoBehaviour
         }
         else
         {
-            // 이름이 없을 때: 정중앙 정렬 + Y 중앙 위치
+            // 이름이 없을 때: 가로·세로 정중앙 정렬 (X도 0f로 초기화)
             bodyText.alignment = TextAlignmentOptions.Center;
-            bodyText.rectTransform.anchoredPosition = new Vector2(originalBodyPos.x, noNameY);
+            bodyText.rectTransform.anchoredPosition = new Vector2(0f, noNameY);
         }
 
         Sprite face = current.lines[index].portrait;
